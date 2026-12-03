@@ -21,4 +21,4 @@ Les cinq projets universitaires ont été réalisés en équipe, avec des tâche
 
 Chaque dépôt présente le résultat du projet et explique comment le lancer.
 
-[Mon parcours sur LinkedIn](https://www.linkedin.com/in/ariles-dadi-2b06b0330/)
+[Mon portfolio](https://ariles.pages.dev) · [Mon parcours sur LinkedIn](https://www.linkedin.com/in/ariles-dadi-2b06b0330/)
